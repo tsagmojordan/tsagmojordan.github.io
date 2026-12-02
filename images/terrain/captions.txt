@@ -1,0 +1,13 @@
+# Légendes des photos de terrain : une ligne par image, au format  numéro:légende
+# 1 correspond à 1.jpg, 2 à 2.jpg, etc. Les lignes qui commencent par # sont ignorées.
+# Le texte après le premier « : » est la légende, elle peut donc contenir d’autres « : ».
+# Exemples (supprimez le # pour les activer) :
+1:Réunion de crite e-GUCE - Douala, Cameroun
+2:Atelier d’analyse avec l’équipe projet MINFOF /COMCAM - Yaoundé, Cameroun
+3:Atelier de restitution des spécfications fonctionnelles élaboré dans le cadre de COMCAM /MINFOF - Kribi, Cameroun
+4:Atelier de restitution des spécfications fonctionnelles élaboré dans le cadre de COMCAM /MINFOF - Kribi, Cameroun
+5-Mon équipe de travaille au sein de MADIA SARL
+6:Atelier de restitution des spécfications fonctionnelles élaboré dans le cadre de COMCAM /MINFOF - Douala, Cameroun
+7:Réunion de lacement projet CAMIS/MINCOMMERCE - Yaoundé, Cameroun
+
+

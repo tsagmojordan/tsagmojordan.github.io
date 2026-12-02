@@ -1,0 +1,2 @@
+Placez ici votre photo de profil : images/profile.jpg (ou .jpeg, .png, .webp).
+Sans photo, le logo JT s'affiche.

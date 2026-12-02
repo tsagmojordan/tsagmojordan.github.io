@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+<title>Jordan Tsagmo — Architecte logiciel & Full Stack</title>
+<meta name="description" content="Portfolio de Jordan Tsagmo : développeur Full Stack, architecte logiciel et DevOps basé à Yaoundé.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="logo"><i class="lg">JT</i><b>jordan<span>.tsagmo</span></b></a>
+    <ul id="menu">
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#experience">Expérience</a></li>
+      <li><a href="#formation">Formation</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div>
+      <button class="icon-btn" id="theme" aria-label="Changer de thème">◐</button>
+      <button class="icon-btn burger" id="burger" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <span class="badge"><i></i>Basé à Yaoundé, Cameroun</span>
+        <h1>Je suis <em>Jordan Tsagmo</em></h1>
+        <div class="role">Je conçois des <b id="typed"></b><span class="cursor"></span></div>
+        <p class="lead" style="margin-top:16px">Développeur Full Stack et architecte logiciel, je construis des plateformes web et mobile sécurisées, de la modélisation métier jusqu’au déploiement en production.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projets">Voir mes projets</a>
+          <a class="btn" href="#contact">Me contacter</a>
+        </div>
+      </div>
+ <div class="photo" id="photo">
+  <div class="frame">
+    <div class="inner">
+      <span class="jt" aria-hidden="true">JT</span>
+      <img id="photo-img" src="images/profile/1.png" alt="Photo de Jordan Tsagmo">
+    </div>
+  </div>
+  <div class="jt-badge" aria-hidden="true">JT</div>
+  <span class="chip-f c1">Java · Spring Boot</span>
+  <span class="chip-f c2">Kafka</span>
+  <span class="chip-f c3">Kubernetes</span>
+</div>
+    <div class="stats">
+      <div class="stat"><b data-n="3" data-s="+">0</b><span>années d’expérience</span></div>
+      <div class="stat"><b data-n="6">0</b><span>développeurs encadrés</span></div>
+      <div class="stat"><b data-n="20" data-s="+">0</b><span>ateliers d’analyse métier</span></div>
+      <div class="stat"><b data-n="8" data-s="+">0</b><span>plateformes livrées</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="apropos">
+  <div class="wrap two">
+    <div class="rv">
+      <div class="kicker">À propos</div>
+      <h2>Architecte autant que bâtisseur</h2>
+    </div>
+    <div class="about rv">
+      <p>Titulaire d’une <b>double diplomation</b> (un <b>Master 2 Professionnel </b> et un <b>Master 2 Recherche en ingénierie logicielle</b>), je conçois et développe des applications web et mobile depuis plus de trois ans, en <b>Java/Spring Boot, Python, Angular et Flutter/Kotlin</b>.</p>
+<p>J’aime autant construire une architecture microservices de zéro qu’auditer et remettre à niveau une plateforme legacy critique. Nourri par la <b>recherche appliquée</b> sur les systèmes complexes et auto-adaptatifs, j’intègre la <b>sécurité applicative</b> (OWASP, PCI-DSS) et le <b>DevOps</b> au cœur de ma façon de travailler, tout comme l’IA générative, que j’utilise au quotidien pour aller plus vite sans sacrifier la qualité du code.</p>
+    </div>
+  </div>
+</section>
+
+<section id="expertise">
+  <div class="wrap">
+    <div class="rv"><div class="kicker">Expertise</div><h2>Ce que je maîtrise</h2>
+    <p class="lead">Un socle technique complet, orienté sécurité, qualité et livraison continue.</p></div>
+    <div class="cards">
+      <article class="card rv"><div class="ico">⚙️</div><h3>Développement Full Stack</h3><p>Applications web et mobile robustes, sécurisées et évolutives.</p><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Python</span><span class="tag">Angular</span><span class="tag">Kotlin</span><span class="tag">Flutter</span></div></article>
+      <article class="card rv"><div class="ico">🏛️</div><h3>Architecture logicielle</h3><p>Conception orientée domaine, du monolithe modulaire aux microservices.</p><div class="tags"><span class="tag">Clean Architecture</span><span class="tag">DDD</span><span class="tag">Microservices</span><span class="tag">Spring Modulith</span></div></article>
+      <article class="card rv"><div class="ico">📡</div><h3>Systèmes événementiels</h3><p>Communication asynchrone, temps réel et IoT.</p><div class="tags"><span class="tag">Kafka</span><span class="tag">RabbitMQ</span><span class="tag">SSE</span><span class="tag">MQTT</span></div></article>
+      <article class="card rv"><div class="ico">🔐</div><h3>Sécurité applicative</h3><p>Protection des données sensibles et conformité aux référentiels.</p><div class="tags"><span class="tag">OWASP</span><span class="tag">PCI DSS</span><span class="tag">JWT</span><span class="tag">AES-256-GCM</span></div></article>
+      <article class="card rv"><div class="ico">🚀</div><h3>DevOps &amp; CI/CD</h3><p>Pipelines automatisés, conteneurisation et déploiement reproductible.</p><div class="tags"><span class="tag">Docker</span><span class="tag">Docker Compose</span><span class="tag">Kubernetes</span><span class="tag">GitLab CI/CD</span><span class="tag">GitHub Actions</span><span class="tag">Ansible</span><span class="tag">GraalVM</span></div></article>
+      <article class="card rv"><div class="ico">🗄️</div><h3>Bases de données</h3><p>Modélisation et administration SQL et NoSQL.</p><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MariaDB</span><span class="tag">Oracle</span><span class="tag">MongoDB</span><span class="tag">Redis</span><span class="tag">MinIO</span></div></article>
+      <article class="card rv"><div class="ico">🤖</div><h3>Ingénierie IA</h3><p>Intégration de LLM dans des produits et des workflows de développement : agents codeurs, RAG, prompt engineering et déploiement local de modèles.</p><div class="tags"><span class="tag">LLM</span><span class="tag">RAG</span><span class="tag">Agents IA</span><span class="tag">Prompt engineering</span><span class="tag">Claude Code</span><span class="tag">Cline</span><span class="tag">Ollama</span></div></article>
+      <article class="card rv"><div class="ico">🧠</div><h3>IA appliquée &amp; recherche</h3><p>Apprentissage par renforcement, LLM frugaux et IA embarquée pour piloter des systèmes réels sous contraintes de ressources.</p><div class="tags"><span class="tag">DQN</span><span class="tag">BitNet 1.58-bit</span><span class="tag">Apprentissage fédéré</span><span class="tag">MAPE-K</span><span class="tag">Gymnasium</span><span class="tag">ESP32</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="projets">
+  <div class="wrap">
+    <div class="rv"><div class="kicker">Projets</div><h2>Réalisations marquantes</h2>
+    <p class="lead">Plateformes institutionnelles, fintech et applications grand public.</p></div>
+    <div class="filters" id="filters">
+      <button class="chip on" data-f="all">Tous</button>
+      <button class="chip" data-f="gov">Institutionnel</button>
+      <button class="chip" data-f="pro">Privé</button>
+      <button class="chip" data-f="rech">Recherche</button>
+    </div>
+    <div class="cards">
+      <article class="card rv link" data-c="gov"><h3><a href="https://comcam.groupe-madia.cm" target="_blank" rel="noopener">COMCAM — export forestier (MINFOF)</a></h3><p>Quotas, suivi des espèces CITES et délivrance de permis en Clean Architecture/DDD. Moteur de reporting multicritères, chiffrement AES-256-GCM et résolution d’un deadlock gagnant 5 à 10 s de latence.</p><div class="tags"><span class="tag">Spring Modulith</span><span class="tag">Kafka</span><span class="tag">Angular</span><span class="tag">MinIO</span></div><div class="open">Ouvrir le projet · serveur de test ↗</div></article>
+      <article class="card rv" data-c="gov"><h3>SMEP — éclairage public national</h3><p>Pilotage technique du système national de gestion de l’éclairage public pour le Ministère de l’Eau et de l’Énergie : domaine métier, intégration MQTT, microservices et pipeline DevOps.</p><div class="tags"><span class="tag">DDD</span><span class="tag">MQTT</span><span class="tag">Microservices</span></div></article>
+      <article class="card rv link" data-c="gov"><h3><a href="https://www.guichetunique.org/webguce/" target="_blank" rel="noopener">e-GUCE — modernisation legacy</a></h3><p>Audit et optimisation d’une plateforme critique (GlassFish, Oracle, Solaris) : analyse statique SonarQube, diagnostic de fuite de pool de connexions, monitoring sur mesure, audit de 348 dépôts GitLab.</p><div class="tags"><span class="tag">GlassFish</span><span class="tag">Oracle</span><span class="tag">SonarQube</span><span class="tag">Bash</span></div><div class="open">Ouvrir le projet · serveur de production ↗</div></article>
+      <article class="card rv link" data-c="pro"><h3><a href="https://sosdoctatest.com" target="_blank" rel="noopener">SOS-DOCTA — plateforme médicale</a></h3><p>Architecture microservices asynchrone haute disponibilité pour le secteur médical belge, avec une équipe de 6 développeurs et plus de 20 ateliers fonctionnels.</p><div class="tags"><span class="tag">Spring Boot</span><span class="tag">Kafka</span><span class="tag">Elasticsearch</span><span class="tag">Angular</span></div><div class="open">Ouvrir le projet · serveur de test ↗</div></article>
+      <article class="card rv link" data-c="pro"><h3><a href="https://play.google.com/store/apps/details?id=com.mydomora.app&amp;pcampaignid=web_share" target="_blank" rel="noopener">Domora — loterie immobilière</a></h3><p>Plateforme web et mobile : achat de tickets, moteur de tirage automatisé et transparent, tirages diffusés en direct à la télévision.</p><div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">Flutter</span><span class="tag">React</span></div><div class="open">Voir sur Google Play ↗</div></article>
+      <article class="card rv link" data-c="pro"><h3><a href="https://aangaraapay.com/" target="_blank" rel="noopener">Aangaraa Pay — agrégateur de paiement</a></h3><p>Développement backend des APIs de paiement, avec une exposition directe aux enjeux de sécurité PCI DSS.</p><div class="tags"><span class="tag">Python</span><span class="tag">Laravel</span><span class="tag">PCI DSS</span></div><div class="open">Ouvrir le projet · serveur de production ↗</div></article>
+      <article class="card rv" data-c="pro"><h3>Elite Move — commande de véhicules</h3><p>Monolithe modulaire, APK Kotlin natif, gestion d’images (MinIO, Tika), machine à états et CI/CD GitHub Actions vers VPS avec images GraalVM.</p><div class="tags"><span class="tag">Kotlin</span><span class="tag">Docker</span><span class="tag">GraalVM</span><span class="tag">PostgreSQL</span></div></article>
+      <article class="card rv" data-c="rech"><h3>Éclairage public cognitif adaptatif</h3><p>Mémoire de Master 2 Recherche (2024 – 2026) : système cognitif adaptatif d’optimisation énergétique de l’éclairage public, combinant apprentissage par renforcement (DQN), LLM BitNet 1.58-bit, boucle MAPE-K et apprentissage fédéré.</p><div class="tags"><span class="tag">DQN</span><span class="tag">Flower</span><span class="tag">ESP32</span><span class="tag">SUMO</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap two">
+    <div class="rv">
+      <div class="kicker">Expérience</div>
+      <h2>Parcours professionnel</h2>
+      <p class="lead">Missions institutionnelles, produits privés et projets à l’international.</p>
+    </div>
+    <div class="timeline rv">
+      <div class="item"><div class="when">2025 – PRÉSENT</div><h3>Architecte logiciel &amp; développeur</h3><div class="org">MADIA SARL · COMCAM, e-GUCE, avant-vente</div><ul><li>Clean Architecture/DDD pour l’export forestier (MINFOF)</li><li>Audit et modernisation de la plateforme e-GUCE</li><li>Rédaction d’offres techniques pour marchés publics, dont plusieurs gagnés</li></ul></div>
+      <div class="item"><div class="when">AVRIL 2026 – PRÉSENT</div><h3>Développeur Java freelance</h3><div class="org">LLR Consulting · Elite Move</div><ul><li>Backend modulaire, APK Kotlin, CI/CD et images GraalVM</li></ul></div>
+      <div class="item"><div class="when">JUILLET 2025 – AOÛT 2026</div><h3>Architecte logiciel &amp; responsable technique IoT</h3><div class="org">Ministère de l’Eau et de l’Énergie · SMEP</div><ul><li>Direction d’équipe, modélisation du domaine, microservices et DevOps</li></ul></div>
+      <div class="item"><div class="when">JUILLET – OCTOBRE 2025</div><h3>Architecte logiciel &amp; lead développeur</h3><div class="org">Domora</div><ul><li>Plateforme web et mobile de loterie immobilière</li></ul></div>
+      <div class="item"><div class="when">AOÛT 2024 – JUILLET 2025</div><h3>Lead développeur / architecte microservices</h3><div class="org">MM SUN CARE · Belgique (à distance)</div><ul><li>Équipe de 6 développeurs, architecture asynchrone haute disponibilité</li></ul></div>
+      <div class="item"><div class="when">2024</div><h3>Développeur backend</h3><div class="org">Aangaraa Pay</div><ul><li>APIs de paiement en Python, PHP/Laravel et Bash</li></ul></div>
+      <div class="item"><div class="when">FÉVRIER – JUIN 2024</div><h3>Développeur logiciel Java</h3><div class="org">3MC Digital</div><ul><li>Modules métier en BDD (Java, Angular, PostgreSQL), documentation OpenAPI/Swagger</li><li>CI/CD avec Docker et GitHub Actions vers VPS</li></ul></div>
+      <div class="item"><div class="when">MAI – JUIN 2023</div><h3>Consultant en informatique &amp; formateur</h3><div class="org">PNDP · Programme National de Développement Participatif</div><ul><li>Supports pédagogiques et formations sur le diagnostic, l’assemblage et la maintenance informatique</li><li>Coaching de jeunes à la création d’ateliers locaux de réparation</li></ul></div>
+      <div class="item"><div class="when">DÉCEMBRE 2022 – MAI 2023</div><h3>Développeur Java junior</h3><div class="org">PowerSoftk</div><ul><li>Développement Full Stack de bout en bout (Spring Boot, API REST, Angular, bases relationnelles)</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="formation">
+  <div class="wrap two">
+    <div class="rv">
+      <div class="kicker">Formation</div>
+      <h2>Parcours académique</h2>
+      <p class="lead">Une double diplomation : un Master 2 professionnel et un Master 2 recherche en ingénierie logicielle.</p>
+    </div>
+    <div class="timeline rv">
+      <div class="item"><div class="when">2024 – 2026</div><h3>Master 2 Recherche en Ingénierie logicielle</h3><div class="org">Mémoire : optimisation énergétique de l’éclairage public par IA</div></div>
+      <div class="item"><div class="when">2023 – 2025</div><h3>Master 2 Professionnel en Informatique</h3><div class="org">Génie Logiciel / Systèmes d’Information · Université de Yaoundé I</div></div>
+      <div class="item"><div class="when">2019 – 2022</div><h3>Licence en Informatique</h3><div class="org">Université de Yaoundé I</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <div class="rv"><div class="kicker">Certifications</div><h2>Formations &amp; certificats</h2>
+    <p class="lead">Une montée en compétence continue sur le DevOps, le backend, les bases de données et l’IA.</p></div>
+    <div class="cards">
+      <article class="card rv cert" data-cert="1" tabindex="0" role="button" aria-label="Voir le certificat 1"><div class="meta">7 octobre 2026 · Orange Digital Center</div><h3>Gestion des bases de données relationnelles avec SQL</h3><p>Modélisation et interrogation de bases de données relationnelles.</p><div class="tags"><span class="tag">SQL</span><span class="tag">Bases de données</span></div><div class="open">🖼 Voir le certificat ↗</div></article>
+      <article class="card rv cert" data-cert="2" tabindex="0" role="button" aria-label="Voir le certificat 2"><div class="meta">8 octobre 2026 · Orange Digital Center</div><h3>Boostez votre valeur en entreprise avec Java &amp; Spring Boot</h3><p>Développement d’applications d’entreprise avec Java et Spring Boot.</p><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span></div><div class="open">🖼 Voir le certificat ↗</div></article>
+      <article class="card rv cert" data-cert="3" tabindex="0" role="button" aria-label="Voir le certificat 3"><div class="meta">9 octobre 2026 · Orange Digital Center</div><h3>Débutez votre parcours DevOps avec Docker</h3><p>Conteneurisation et fondamentaux DevOps avec Docker.</p><div class="tags"><span class="tag">Docker</span><span class="tag">DevOps</span></div><div class="open">🖼 Voir le certificat ↗</div></article>
+      <article class="card rv cert" data-cert="4" tabindex="0" role="button" aria-label="Voir le certificat 4"><div class="meta">25 septembre 2026 · France Université Numérique</div><h3>L’IA pour les sciences de la durabilité (IRD)</h3><p>Badge de réussite (seuil de 80 %) : IA frugale, éthique et déploiement responsable, notamment dans les pays du Sud.</p><div class="tags"><span class="tag">IA frugale</span><span class="tag">Éthique de l’IA</span></div><a class="verify" href="https://openbadgefactory.com/obv3/credentials/ccd99aa9800219c8aee8444560b53d8a08539fdb" target="_blank" rel="noopener">Vérifier le badge →</a><div class="open">🖼 Voir le certificat ↗</div></article>
+      <article class="card rv cert" data-cert="5" tabindex="0" role="button" aria-label="Voir le certificat 5"><div class="meta">25 septembre 2026 · Skul-Lab</div><h3>IA pour l’analyse des données de recherche en santé</h3><p>Attestation de réussite sur l’application de l’intelligence artificielle à l’analyse de données de recherche en santé.</p><div class="tags"><span class="tag">IA</span><span class="tag">Analyse de données</span></div><a class="verify" href="https://www.skul-lab.com/certificates/b465c371-b488-4474-91b5-17bb0749fb75" target="_blank" rel="noopener">Vérifier l’attestation →</a><div class="open">🖼 Voir le certificat ↗</div></article>
+      <article class="card rv cert" data-cert="6" tabindex="0" role="button" aria-label="Voir le certificat 6"><div class="meta">Novembre 2026 · Orange Digital Center Mali</div><h3>DevOps &amp; CI/CD pour les professionnels</h3><p>Automatisation de la chaîne de livraison et pratiques DevOps en contexte professionnel.</p><div class="tags"><span class="tag">DevOps</span><span class="tag">CI/CD</span></div><div class="open">🖼 Voir le certificat ↗</div></article>
+    </div>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="wrap">
+    <div class="rv"><div class="kicker">Galerie</div><h2>En images</h2>
+    <p class="lead">Mes certificats et quelques moments sur le terrain. Cliquez sur une image pour l’agrandir.</p></div>
+    <div class="filters" role="tablist" id="gtabs">
+      <button class="chip on" role="tab" data-g="certifications">Certifications</button>
+      <button class="chip" role="tab" data-g="terrain">Sur le terrain</button>
+    </div>
+    <div class="gal" id="gal-certifications"></div>
+    <div class="gal" id="gal-terrain" hidden></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact rv">
+      <div class="kicker">Contact</div>
+      <h2>Travaillons ensemble</h2>
+      <p class="lead" style="margin:10px auto 26px">Une mission d’architecture, un audit ou un nouveau produit à construire ? Écrivez-moi, je réponds rapidement.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:jordantsagmo@gmail.com">jordantsagmo@gmail.com</a>
+        <a class="btn wa" href="https://wa.me/237698192918?text=Bonjour%20Jordan%2C%20je%20vous%20%C3%A9cris%20depuis%20votre%20portfolio." target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn" href="https://www.linkedin.com/in/jordan-tsagmo" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/tsagmojordan" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<a class="wa-fab" href="https://wa.me/237698192918?text=Bonjour%20Jordan%2C%20je%20vous%20%C3%A9cris%20depuis%20votre%20portfolio." target="_blank" rel="noopener" aria-label="Me contacter sur WhatsApp">💬</a>
+
+<footer>© <span id="year"></span> Feujio Tsagmo Simplice Jordan · Yaoundé, Cameroun</footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Visionneuse d’images">
+  <button class="lb-x" aria-label="Fermer">✕</button>
+  <button class="lb-nav prev" aria-label="Image précédente">‹</button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button class="lb-nav next" aria-label="Image suivante">›</button>
+</div>
+
+<script src="captions.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

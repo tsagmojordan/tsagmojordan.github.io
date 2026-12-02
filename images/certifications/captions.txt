@@ -1,0 +1,8 @@
+# Légendes des certificats : une ligne par image, au format  numéro:légende
+# 1 correspond à 1.jpg, 2 à 2.jpg, etc. Les lignes qui commencent par # sont ignorées.
+1:Gestion des bases de données relationnelles avec SQL · Orange Digital Center · 7 octobre 2026
+2:Boostez votre valeur en entreprise avec Java & Spring Boot · Orange Digital Center · 8 octobre 2026
+3:Débutez votre parcours DevOps avec Docker · Orange Digital Center · 9 octobre 2026
+4:L’IA pour les sciences de la durabilité (IRD) · France Université Numérique · 25 septembre 2026
+5:IA pour l’analyse des données de recherche en santé · Skul-Lab · 25 septembre 2026
+6:DevOps & CI/CD pour les professionnels · Orange Digital Center Mali · novembre 2026
